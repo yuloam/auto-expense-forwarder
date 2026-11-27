@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">消费入账助手</string>
+    <string name="launcher_name">入账助手</string>
+    <style name="Theme.Expense" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

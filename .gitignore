@@ -1,0 +1,30 @@
+# Android & Gradle
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Signing & Secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+
+# Build artifacts & local toolchains
+*.apk
+*.aab
+.toolchain/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
